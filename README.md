@@ -12,4 +12,4 @@ Na raiz do projeto, execute `python3 -m http.server 8000` e abra `http://localho
 
 ## Rastreamento e ofertas
 
-O script da DeuROI e o Pixel da Meta de PageView estão no `index.html`. Os botões dos planos ainda exibem a prévia da oferta. Substitua-os pelos links de checkout de cada plano antes de enviar tráfego pago.
+O script da DeuROI e o Pixel da Meta de PageView estão no `index.html`. Os botões do Plano Premium (R$ 19,90) e do Kit Básico (R$ 9,90) abrem os respectivos checkouts da Wiapy.

@@ -39,13 +39,3 @@ showcase.addEventListener('click', (event) => {
 mapPreview.addEventListener('click', (event) => {
   if (event.target === mapPreview) mapPreview.close();
 });
-
-const checkoutPreview = document.querySelector('.checkout-preview');
-const checkoutTitle = document.querySelector('#checkout-title');
-
-for (const button of document.querySelectorAll('[data-plan]')) {
-  button.addEventListener('click', () => {
-    checkoutTitle.textContent = button.dataset.plan;
-    checkoutPreview.showModal();
-  });
-}
